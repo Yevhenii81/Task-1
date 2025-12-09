@@ -1,0 +1,23 @@
+.header {
+  width: 100%;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  background: white;
+  border-bottom: 1px solid #f0f0f0;
+   color: black;
+}
+
+.logo {
+  background: #f6f8ff;
+  padding: 8px 12px;
+  border-radius: 8px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.logo-icon {
+  font-size: 18px;
+}

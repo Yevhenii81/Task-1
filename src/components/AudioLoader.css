@@ -1,0 +1,30 @@
+.audio-loader {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 100px;
+}
+
+.audio-loader span {
+  width: 6px;
+  height: 10px;
+  background: #83bfff;
+  border-radius: 12px;
+  transform-origin: center;
+  opacity: 0;
+  animation: appear 2s infinite ease-in-out;
+}
+
+.audio-loader span:nth-child(1) { animation-delay: 0s; }
+.audio-loader span:nth-child(2) { animation-delay: 0.2s; height: 20px; }
+.audio-loader span:nth-child(3) { animation-delay: 0.4s; height: 30px; }
+.audio-loader span:nth-child(4) { animation-delay: 0.6s; height: 40px; }
+.audio-loader span:nth-child(5) { animation-delay: 0.8s; height: 30px; }
+.audio-loader span:nth-child(6) { animation-delay: 1s; height: 20px; }
+.audio-loader span:nth-child(7) { animation-delay: 1.2s; height: 10px; }
+
+@keyframes appear {
+  0%, 100% { transform: scaleY(0); opacity: 0; }
+  50% { transform: scaleY(1); opacity: 1; }
+}
